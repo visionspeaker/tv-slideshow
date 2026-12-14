@@ -242,6 +242,26 @@
         }
       ],
       "days": []
+    },
+    {
+      "name": "새 시간대",
+      "start": "09:00",
+      "end": "18:00",
+      "slides": [
+        {
+          "type": "image",
+          "src": "images/p5l_pjt_ph1_분전반_1.png",
+          "duration": 15
+        },
+        {
+          "type": "image",
+          "src": "images/p5l_pjt_ph1_분전반_2.png",
+          "duration": 15
+        }
+      ],
+      "days": [
+        4
+      ]
     }
   ],
   "default": {
