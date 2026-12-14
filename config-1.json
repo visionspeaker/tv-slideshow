@@ -12,7 +12,6 @@
       "name": "오전업무",
       "days": [
         1,
-        2,
         3,
         4,
         5
@@ -219,7 +218,6 @@
       ],
       "days": [
         1,
-        2,
         3,
         4,
         5
@@ -245,7 +243,27 @@
     },
     {
       "name": "새 시간대",
-      "start": "09:00",
+      "start": "07:00",
+      "end": "11:40",
+      "slides": [
+        {
+          "type": "image",
+          "src": "images/p5l_pjt_ph1_분전반_1.png",
+          "duration": 15
+        },
+        {
+          "type": "image",
+          "src": "images/p5l_pjt_ph1_분전반_2.png",
+          "duration": 15
+        }
+      ],
+      "days": [
+        2
+      ]
+    },
+    {
+      "name": "새 시간대",
+      "start": "13:00",
       "end": "18:00",
       "slides": [
         {
