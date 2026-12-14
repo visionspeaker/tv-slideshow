@@ -224,25 +224,7 @@
       ]
     },
     {
-      "name": "새 시간대",
-      "start": "00:00",
-      "end": "18:00",
-      "slides": [
-        {
-          "type": "image",
-          "src": "images/egis입회시험1.png",
-          "duration": 15
-        },
-        {
-          "type": "image",
-          "src": "images/egis_입회시험2.png",
-          "duration": 15
-        }
-      ],
-      "days": []
-    },
-    {
-      "name": "새 시간대",
+      "name": "검수_오전",
       "start": "07:00",
       "end": "11:40",
       "slides": [
@@ -262,7 +244,7 @@
       ]
     },
     {
-      "name": "새 시간대",
+      "name": "검수_오후",
       "start": "13:00",
       "end": "17:30",
       "slides": [
