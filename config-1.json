@@ -267,12 +267,12 @@
       "slides": [
         {
           "type": "image",
-          "src": "images/삼성SDI-1.png",
+          "src": "images/삼성SDI_1.png",
           "duration": 15
         },
         {
           "type": "image",
-          "src": "images/삼성SDI-2.png",
+          "src": "images/삼성SDI_2.png",
           "duration": 15
         }
       ],
