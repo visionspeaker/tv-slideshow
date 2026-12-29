@@ -13,7 +13,6 @@
       "days": [
         1,
         2,
-        3,
         4,
         5
       ],
@@ -220,7 +219,6 @@
       "days": [
         1,
         2,
-        3,
         4,
         5
       ]
@@ -232,16 +230,18 @@
       "slides": [
         {
           "type": "image",
-          "src": "images/p5l_pjt_ph1_분전반_1.png",
+          "src": "images/p5l_ph1_fab_수배전반_1.png",
           "duration": 15
         },
         {
           "type": "image",
-          "src": "images/p5l_pjt_ph1_분전반_2.png",
+          "src": "images/p5l_ph1_fab_수배전반_2.png",
           "duration": 15
         }
       ],
-      "days": []
+      "days": [
+        3
+      ]
     },
     {
       "name": "검수_오후",
@@ -250,16 +250,18 @@
       "slides": [
         {
           "type": "image",
-          "src": "images/p5l_pjt_ph1_분전반_1.png",
+          "src": "images/p5l_ph1_fab_수배전반_1.png",
           "duration": 15
         },
         {
           "type": "image",
-          "src": "images/p5l_pjt_ph1_분전반_2.png",
+          "src": "images/p5l_ph1_fab_수배전반_2.png",
           "duration": 15
         }
       ],
-      "days": []
+      "days": [
+        3
+      ]
     },
     {
       "name": "삼성SDI",
